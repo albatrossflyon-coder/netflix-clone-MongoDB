@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.png" alt="Netflix Clone" width="100%"/>
+</p>
+
 # Netflix Clone - Full Stack Project
 
 A complete Netflix clone built with React frontend and Node.js/Express backend with MongoDB database.
